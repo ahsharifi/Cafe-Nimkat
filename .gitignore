@@ -1,0 +1,45 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.zed/
+.cursor/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+
+# Dependencies / builds
+node_modules/
+vendor/
+dist/
+dist-ssr/
+build/
+coverage/
+.phpunit.cache/
+.phpunit.result.cache
+
+# Laravel runtime/public generated
+Backend/public/build
+Backend/public/hot
+Backend/public/storage
+Backend/storage/*.key
+Backend/storage/pail
+
+# Local folders (explicitly ignored per request)
+Files/
+Nimkat admin/
+
+# Misc
+*.local

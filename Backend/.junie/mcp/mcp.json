@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/usr/bin/php8.4",
+            "args": [
+                "/home/blackturtle/Desktop/projects/Cafe Nimkat/laravel-api/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
